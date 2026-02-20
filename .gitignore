@@ -1,0 +1,25 @@
+# Airflow
+logs/
+airflow.db
+webserver_config.py
+
+# Docker / env
+.env
+__pycache__/
+*.pyc
+
+# Python
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# data
+data/

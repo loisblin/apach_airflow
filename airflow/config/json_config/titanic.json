@@ -1,0 +1,14 @@
+{
+  "dataset": {
+    "source": "kaggle",
+    "name": "heptapod/titanic"
+  },
+  "pipeline_id": "titanic_pipeline",
+  "target": "2urvived",
+  "model": {
+    "name": "random_forest",
+    "params": {"n_estimators": 200, "max_depth": 5}
+  },
+  "split": {"test_size": 0.2, "random_state": 42},
+  "evaluation": {"metric": "accuracy", "min_score": 0.75}
+}
